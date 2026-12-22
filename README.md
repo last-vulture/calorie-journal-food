@@ -4,8 +4,8 @@ Two SQLite files with food values, made for an offline calorie diary. Names are 
 
 | File | Holds | Licence |
 |---|---|---|
-| `generic` | 7,653 plain foods and home dishes, per 100 g, with 15 vitamins and minerals | [CC BY 4.0](licences/CC-BY-4.0.txt) |
-| `off_pack` | 26,173 products with a barcode, sold in Ukraine and Czechia, per 100 g or 100 ml | [ODbL 1.0](licences/ODbL-1.0.txt) |
+| `generic` | 8,285 plain foods and home dishes, per 100 g, with 15 vitamins and minerals | [CC BY 4.0](licences/CC-BY-4.0.txt) |
+| `off_pack` | 26,102 products with a barcode, sold in Ukraine and Czechia, per 100 g or 100 ml | [ODbL 1.0](licences/ODbL-1.0.txt) |
 
 [manifest.json](manifest.json) lists the current version, the size and the SHA-256 of each file.
 
@@ -15,9 +15,11 @@ Two SQLite files with food values, made for an offline calorie diary. Names are 
 
 - Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0. Karlsruhe. DOI [10.25826/Data20251217-134202-0](https://doi.org/10.25826/Data20251217-134202-0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: names translated, values converted to whole units, some rows replaced or completed from USDA.
 - U.S. Department of Agriculture, Agricultural Research Service: [FoodData Central](https://fdc.nal.usda.gov/), SR Legacy and FNDDS, and the Table of Nutrient Retention Factors, Release 6. Public domain (CC0). Changes: carbohydrate converted to exclude fibre.
+- Anses (2020): Ciqual French food composition table. DOI [10.5281/zenodo.4770202](https://doi.org/10.5281/zenodo.4770202), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: a few foods only, names translated, values converted to whole units, vitamin A recalculated.
+- Ministry of Education, Culture, Sports, Science and Technology, Japan: [Standard Tables of Food Composition in Japan](https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html), Eighth Revised Edition, supplemented 2023, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: a few foods only, names translated, values converted to whole units, carbohydrate converted to exclude fibre, vitamin A and salt recalculated.
 - Home dishes: own recipes, calculated from the foods above.
 
-**`off_pack`** contains information from [Open Food Facts](https://world.openfoodfacts.org/), which is made available here under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Changes: products of Ukraine and Czechia only, implausible records left out, some names translated or corrected. [filter/](filter/) has the query that picks the records and its result. It ran on `food.parquet` of the [Open Food Facts dump](https://huggingface.co/datasets/openfoodfacts/product-database), revision `ba0c905` of 22 December 2026.
+**`off_pack`** contains information from [Open Food Facts](https://world.openfoodfacts.org/), which is made available here under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Changes: products of Ukraine and Czechia only, implausible records left out, values that Open Food Facts estimated from the ingredients left out, some names translated or corrected. [filter/](filter/) has the query that picks the records and its result. It ran on `food.parquet` of the [Open Food Facts dump](https://huggingface.co/datasets/openfoodfacts/product-database), revision `ba0c905` of 22 December 2026, and on the full export `openfoodfacts-products.jsonl.gz` of the same night, which tells label values from estimates.
 
 The two files stay separate, because their licences differ. The table `source` in each file repeats the credit.
 

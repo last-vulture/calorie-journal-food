@@ -3,23 +3,23 @@
   "packs": [
     {
       "pack": "generic",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "licence": "CC BY 4.0",
-      "file": "packs/generic-2026.12.1.db.gz",
-      "size": 1598244,
-      "sha256": "d255d890d90a4423d609c1630abd87b0ee964bc06f7835b354f23a08b77188b8",
-      "unpacked_size": 6406144,
-      "unpacked_sha256": "6ac2b72f03c5ca31a0275630b62c9a6ec8ae3e890c1c66a25ce661e7a878fe7b"
+      "file": "packs/generic-2026.12.2.db.gz",
+      "size": 2005482,
+      "sha256": "3c4db6b2fa375ae38f76007a6eba591b0c5e244c0dede3cda2aa422bbf3bb644",
+      "unpacked_size": 7864320,
+      "unpacked_sha256": "8473f8fabec2654f5869318c42bf57ec684a62b1b172360307ef00ba05a01bfb"
     },
     {
       "pack": "off",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "licence": "ODbL 1.0",
-      "file": "packs/off_pack-2026.12.1.db.gz",
-      "size": 4253786,
-      "sha256": "c53a440c7fe5c138a44df5e4caf834543a8dee7333e9ae3d0d53bf7ec75b7024",
-      "unpacked_size": 13242368,
-      "unpacked_sha256": "49885308b50b8213a2a24a251e95f53c89b154978847617573ac3b22aa0d4276"
+      "file": "packs/off_pack-2026.12.2.db.gz",
+      "size": 4247881,
+      "sha256": "6cad7fe6e83096e711b03c6d3d091515c74306f7804a12c6ba13b7d6edf2ec8e",
+      "unpacked_size": 13246464,
+      "unpacked_sha256": "3266602209bf5477f8c0e742a7eab7325892f3b19f7f106049591a20c11d73fa"
     }
   ]
 }
