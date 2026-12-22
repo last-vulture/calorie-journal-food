@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "pack": "generic",
+      "version": "2026.12.1",
+      "licence": "CC BY 4.0",
+      "file": "packs/generic-2026.12.1.db.gz",
+      "size": 1598244,
+      "sha256": "d255d890d90a4423d609c1630abd87b0ee964bc06f7835b354f23a08b77188b8",
+      "unpacked_size": 6406144,
+      "unpacked_sha256": "6ac2b72f03c5ca31a0275630b62c9a6ec8ae3e890c1c66a25ce661e7a878fe7b"
+    },
+    {
+      "pack": "off",
+      "version": "2026.12.1",
+      "licence": "ODbL 1.0",
+      "file": "packs/off_pack-2026.12.1.db.gz",
+      "size": 4253786,
+      "sha256": "c53a440c7fe5c138a44df5e4caf834543a8dee7333e9ae3d0d53bf7ec75b7024",
+      "unpacked_size": 13242368,
+      "unpacked_sha256": "49885308b50b8213a2a24a251e95f53c89b154978847617573ac3b22aa0d4276"
+    }
+  ]
+}
