@@ -4,7 +4,7 @@ Two SQLite files with food values, made for an offline calorie diary. Names are 
 
 | File | Holds | Licence |
 |---|---|---|
-| `generic` | 8,444 plain foods and home dishes, per 100 g, with 15 vitamins and minerals | [CC BY 4.0](licences/CC-BY-4.0.txt) |
+| `generic` | 8,685 plain foods and home dishes, per 100 g, with 15 vitamins and minerals | [CC BY 4.0](licences/CC-BY-4.0.txt) |
 | `off_pack` | 26,411 products with a barcode, sold in Ukraine and Czechia, per 100 g or 100 ml | [ODbL 1.0](licences/ODbL-1.0.txt) |
 
 [manifest.json](manifest.json) lists the current version, the size and the SHA-256 of each file.
