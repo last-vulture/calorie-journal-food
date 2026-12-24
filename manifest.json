@@ -3,13 +3,13 @@
   "packs": [
     {
       "pack": "generic",
-      "version": "2026.12.5",
+      "version": "2026.12.6",
       "licence": "CC BY 4.0",
-      "file": "packs/generic-2026.12.5.db.gz",
-      "size": 2314750,
-      "sha256": "5382305e2265f4c1468fb8c6bd157ff4e4ce76199690c4dc6607ebf4e9d25c78",
-      "unpacked_size": 9170944,
-      "unpacked_sha256": "0d423babfda451acd3e9a448850dcd62926d3a0e274dd1ec2ebce4f872b4a6b3"
+      "file": "packs/generic-2026.12.6.db.gz",
+      "size": 2318695,
+      "sha256": "f0d6b661930afae385eade385c2a19192bae36692e99f485cb17c11b17629e9a",
+      "unpacked_size": 9187328,
+      "unpacked_sha256": "213fdd68cedc07fd23485483096d1a74ef655196d8d50a902edf1dc960f5c529"
     },
     {
       "pack": "off",
