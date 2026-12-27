@@ -13,13 +13,13 @@
     },
     {
       "pack": "off",
-      "version": "2026.12.4",
+      "version": "2026.12.7",
       "licence": "ODbL 1.0",
-      "file": "packs/off_pack-2026.12.4.db.gz",
-      "size": 4297873,
-      "sha256": "f55b9f084c951f6a0fee5c61706c955831d20337140e8633cceb7f536f92e891",
-      "unpacked_size": 13447168,
-      "unpacked_sha256": "617fc7c4d11d322a8281a1323029e95f33a5067b706ab6cb7ffd5010646e9e64"
+      "file": "packs/off_pack-2026.12.7.db.gz",
+      "size": 4326268,
+      "sha256": "23186202f897deb69cdf5c2e169d4bdb15e9f73a867a849370e8845c8f2bfb41",
+      "unpacked_size": 13529088,
+      "unpacked_sha256": "f3d979916e8070781497cb47a66efd6564b6f22aefdaa4a554baebfa3ebd695c"
     }
   ]
 }

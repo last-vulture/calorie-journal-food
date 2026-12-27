@@ -5,7 +5,7 @@ Two SQLite files with food values, made for an offline calorie diary. Names are 
 | File | Holds | Licence |
 |---|---|---|
 | `generic` | 8,685 plain foods and home dishes, per 100 g, with 15 vitamins and minerals | [CC BY 4.0](licences/CC-BY-4.0.txt) |
-| `off_pack` | 26,411 products with a barcode, sold in Ukraine and Czechia, per 100 g or 100 ml | [ODbL 1.0](licences/ODbL-1.0.txt) |
+| `off_pack` | 26,569 products with a barcode, sold in Ukraine and Czechia, per 100 g or 100 ml | [ODbL 1.0](licences/ODbL-1.0.txt) |
 
 [manifest.json](manifest.json) lists the current version, the size and the SHA-256 of each file.
 
@@ -21,7 +21,7 @@ Two SQLite files with food values, made for an offline calorie diary. Names are 
 - Home dishes: own recipes, calculated from the foods above.
 - Dishes named after a restaurant chain: values of USDA for the restaurants in the USA, or own recipes. The line under the name says which. None of the values come from the chains, and they do not endorse these files.
 
-**`off_pack`** contains information from [Open Food Facts](https://world.openfoodfacts.org/), which is made available here under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Changes: products of Ukraine and Czechia only, implausible records left out, values that Open Food Facts estimated from the ingredients left out, some names translated or corrected. For 309 products of Ukraine that had a photo of the label and no values, AI agents read the values from the photo: [filter/off-photo-labels.tsv](filter/off-photo-labels.tsv). [filter/](filter/) has the query that picks the records and its result. It ran on `food.parquet` of the [Open Food Facts dump](https://huggingface.co/datasets/openfoodfacts/product-database), revision `ba0c905` of 22 December 2026, and on the full export `openfoodfacts-products.jsonl.gz` of the same night, which tells label values from estimates.
+**`off_pack`** contains information from [Open Food Facts](https://world.openfoodfacts.org/), which is made available here under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Changes: products of Ukraine and Czechia only, implausible records left out, values that Open Food Facts estimated from the ingredients left out, some names translated or corrected. For 309 products of Ukraine that had a photo of the label and no values, AI agents read the values from the photo: [filter/off-photo-labels.tsv](filter/off-photo-labels.tsv). For a few labels that were typed in wrong, such as a tenth of every value, we corrected the values: [filter/off-corrected-labels.tsv](filter/off-corrected-labels.tsv). [filter/](filter/) has the query that picks the records and its result. It ran on `food.parquet` of the [Open Food Facts dump](https://huggingface.co/datasets/openfoodfacts/product-database), revision `e826c20` of 27 December 2026, and on the full export `openfoodfacts-products.jsonl.gz` of the same night, which tells label values from estimates.
 
 The two files stay separate, because their licences differ. The table `source` in each file repeats the credit.
 
